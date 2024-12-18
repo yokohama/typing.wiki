@@ -74,7 +74,7 @@ export const useResults = () => {
     };
 
     fetchResults();
-  }, [endpoint]);
+  }, []);
 
   return { results, loading };
 };
