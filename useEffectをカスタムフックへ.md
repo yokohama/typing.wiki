@@ -93,7 +93,10 @@ import Loading from '@/components/Loading';
 export default function Page() {
   const { results, loading } = useResults();
 
-  // ソートされた結果を useMemo を使って効率化
+  /*
+   * この部分は当リファクタリングの対象ではありません。
+   * ソートされた結果を useMemo を使って効率化
+   */
   const sortedResults = useMemo(() => {
     return results
       ?.filter((result) => result.created_at !== undefined)
