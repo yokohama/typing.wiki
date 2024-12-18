@@ -52,7 +52,7 @@ src/
 │   └── useResults.ts
 ```
 
-作成した`useResults.ts`の中に、ビジネスロジックをまとめます。
+作成した`useResults.ts`の中に、ビジネスロジックをまとめます。これによりこのビジネスロジックは他のコンポーネントからの利用可能となりました。
 ```jsx
 import { useEffect, useState } from 'react';
 import { fetchData } from '@/lib/api';
