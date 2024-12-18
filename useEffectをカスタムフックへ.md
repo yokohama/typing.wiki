@@ -3,6 +3,8 @@
 - カスタムフックの導入により、データ取得ロジックを再利用可能にし、テストしやすくする。
 
 # 悪い例
+`useEffect`がたくさんあって、読みずらい。
+
 ```jsx
 export default function Page() {
   const endpoint = ${process.env.NEXT_PUBLIC_API_ENDPOINT_URL}/user/results;
